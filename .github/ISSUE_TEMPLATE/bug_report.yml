@@ -2,6 +2,7 @@ name: "🐛 Bug report / Rapport de bug"
 description: "Report a problem with Eontril Beta / Signaler un problème avec Eontril Beta"
 title: "[BUG] "
 labels: ["bug"]
+
 body:
   - type: markdown
     attributes:
@@ -11,9 +12,11 @@ body:
         Thanks for helping us improve Eontril!
         Merci de nous aider à améliorer Eontril!
 
-        Please provide as much information as possible. You do not need to include personal information.
+        Please provide as much useful information as possible.
+        Merci de fournir le plus d'informations utiles possible.
 
-        Merci de fournir le plus d'informations possible. N'incluez aucune information personnelle.
+        Do not include passwords or sensitive personal information.
+        N'incluez aucun mot de passe ni information personnelle sensible.
 
   - type: dropdown
     id: category
@@ -41,7 +44,7 @@ body:
     id: problem
     attributes:
       label: "What happened? / Que s'est-il passé?"
-      description: "Describe the problem clearly. / Décrivez clairement le problème."
+      description: "Describe the problem clearly. You can also paste screenshots directly in this field. / Décrivez clairement le problème. Vous pouvez aussi coller vos captures directement dans ce champ."
       placeholder: "Example / Exemple : Xbox games installed on my PC are not appearing in the Eontril library."
     validations:
       required: true
@@ -115,32 +118,30 @@ body:
         - "Dark / Sombre"
         - "Light / Clair"
         - "System / Système"
-        - "Unknown / Je ne sais pas"
+        - "Not relevant / Non pertinent"
+    validations:
+      required: true
 
   - type: textarea
     id: diagnostic
     attributes:
       label: "Eontril diagnostic"
-      description: "Paste the diagnostic copied from Eontril here. / Collez ici le diagnostic copié depuis Eontril."
+      description: "Paste the diagnostic copied from Eontril here if available. / Collez ici le diagnostic copié depuis Eontril si disponible."
       placeholder: |
-        Paste Eontril diagnostic here...
-        Collez le diagnostic Eontril ici...
+        Eontril version:
+        Windows:
+        Language:
+        Theme:
+        Platforms detected:
 
-        Please check that it does not contain information you do not want to share.
-        Vérifiez qu'il ne contient aucune information que vous ne souhaitez pas partager.
-
-  - type: textarea
-    id: screenshots
-    attributes:
-      label: "Screenshots / Captures d'écran"
-      description: "Drag screenshots here if they help explain the problem. / Glissez vos captures ici si elles peuvent aider à comprendre le problème."
-      placeholder: "Drag and drop images here / Glissez-déposez les images ici"
+        Please verify that the diagnostic contains no information you do not want to share.
+        Vérifiez que le diagnostic ne contient aucune information que vous ne souhaitez pas partager.
 
   - type: textarea
     id: additional
     attributes:
       label: "Additional information / Informations supplémentaires"
-      description: "Anything else that could help us investigate. / Toute autre information pouvant nous aider."
+      description: "Anything else that could help us investigate. You may also add screenshots or files here. / Toute autre information pouvant nous aider. Vous pouvez également ajouter des captures ou fichiers ici."
 
   - type: checkboxes
     id: privacy
