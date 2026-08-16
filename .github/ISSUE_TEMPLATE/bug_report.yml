@@ -1,0 +1,151 @@
+name: "🐛 Bug report / Rapport de bug"
+description: "Report a problem with Eontril Beta / Signaler un problème avec Eontril Beta"
+title: "[BUG] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        # 🐛 Eontril Beta — Bug Report
+
+        Thanks for helping us improve Eontril!
+        Merci de nous aider à améliorer Eontril!
+
+        Please provide as much information as possible. You do not need to include personal information.
+
+        Merci de fournir le plus d'informations possible. N'incluez aucune information personnelle.
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: "Category / Catégorie"
+      description: "Which part of Eontril is affected? / Quelle partie d'Eontril est concernée?"
+      options:
+        - "Game detection / Détection des jeux"
+        - "Library / Bibliothèque"
+        - "PlayMatch"
+        - "Statistics / Statistiques"
+        - "Journey / Parcours"
+        - "Home / Accueil"
+        - "Settings / Paramètres"
+        - "Game page / Page d'un jeu"
+        - "Theme or interface / Thème ou interface"
+        - "Translation / Traduction"
+        - "Performance"
+        - "Crash or startup / Plantage ou démarrage"
+        - "Other / Autre"
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: "What happened? / Que s'est-il passé?"
+      description: "Describe the problem clearly. / Décrivez clairement le problème."
+      placeholder: "Example / Exemple : Xbox games installed on my PC are not appearing in the Eontril library."
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: "Steps to reproduce / Étapes pour reproduire"
+      description: "What should we do to see the same problem? / Que devons-nous faire pour reproduire le problème?"
+      placeholder: |
+        1. Open / Ouvrir...
+        2. Click / Cliquer sur...
+        3. Select / Sélectionner...
+        4. The problem appears / Le problème apparaît...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: "Expected result / Résultat attendu"
+      description: "What should have happened instead? / Qu'aurait-il dû se passer?"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: frequency
+    attributes:
+      label: "Frequency / Fréquence"
+      description: "How often does this happen? / À quelle fréquence le problème se produit-il?"
+      options:
+        - "Always / Toujours"
+        - "Often / Souvent"
+        - "Sometimes / Parfois"
+        - "Once / Une seule fois"
+        - "Unknown / Je ne sais pas"
+    validations:
+      required: true
+
+  - type: input
+    id: game
+    attributes:
+      label: "Game or launcher / Jeu ou launcher"
+      description: "If applicable. / Si applicable."
+      placeholder: "Example: Steam, Xbox, Roblox, Vintage Story..."
+
+  - type: input
+    id: version
+    attributes:
+      label: "Eontril version / Version d'Eontril"
+      placeholder: "Example: 0.9.8"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: language
+    attributes:
+      label: "Eontril language / Langue d'Eontril"
+      options:
+        - "Français"
+        - "English"
+        - "Other / Autre"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: theme
+    attributes:
+      label: "Theme / Thème"
+      options:
+        - "Dark / Sombre"
+        - "Light / Clair"
+        - "System / Système"
+        - "Unknown / Je ne sais pas"
+
+  - type: textarea
+    id: diagnostic
+    attributes:
+      label: "Eontril diagnostic"
+      description: "Paste the diagnostic copied from Eontril here. / Collez ici le diagnostic copié depuis Eontril."
+      placeholder: |
+        Paste Eontril diagnostic here...
+        Collez le diagnostic Eontril ici...
+
+        Please check that it does not contain information you do not want to share.
+        Vérifiez qu'il ne contient aucune information que vous ne souhaitez pas partager.
+
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: "Screenshots / Captures d'écran"
+      description: "Drag screenshots here if they help explain the problem. / Glissez vos captures ici si elles peuvent aider à comprendre le problème."
+      placeholder: "Drag and drop images here / Glissez-déposez les images ici"
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: "Additional information / Informations supplémentaires"
+      description: "Anything else that could help us investigate. / Toute autre information pouvant nous aider."
+
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: "Privacy / Confidentialité"
+      options:
+        - label: "I checked that my report does not contain passwords or other sensitive personal information. / J'ai vérifié que mon rapport ne contient aucun mot de passe ni autre information personnelle sensible."
+          required: true
